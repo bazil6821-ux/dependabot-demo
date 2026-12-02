@@ -1,5 +1,6 @@
 # Dependabot demo
 
+
 A repository containing insecure, outdated dependencies to demo the power of Dependabot.
 
 > [!IMPORTANT]
